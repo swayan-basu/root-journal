@@ -41,4 +41,4 @@ nav:
       - Instant Lab: projects/instant-lab.md
       - Complaint Management System: projects/complaint-system.md
   - TryHackMe:
-       - Walkthroughs: tryhackme/index.md
+       - Walkthroughs: tryhackme/aoc-26/day-01.md
